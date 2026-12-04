@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 MAINTAINER Vladimir Vitkov <vvitkov@linux-bg.org>
 
 ENV CONSUL_TEMPLATE_VERSION=0.14.0
